@@ -1,0 +1,179 @@
+.container {
+    max-width: 1000px;
+    width: 100%;
+    flex: 1;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0 1em;
+}
+
+.header {
+    background-color: red;
+    color: white;
+    height: 80px;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    height: inherit;
+}
+
+.header ol {
+    display: flex;
+    height: inherit;
+}
+
+.header ol li {
+    height: inherit;
+    display: flex;
+    align-items: center;
+}
+
+.header a {
+    display: flex;
+    align-items: center;
+    height: inherit;
+    padding: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.link {
+    text-decoration: none;
+    color: white;
+}
+
+strong {
+    color: blue;
+    text-transform: uppercase;
+}
+
+/* SECCIÓN PRINCIPAL */
+.Jorge {
+    background-color: #1b2127;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px 0;
+}
+
+.Jorge .titulo {
+    color: white;
+    font-size: 3em;
+    width: 50%;
+    min-width: 280px;
+}
+
+.Jorge-img {
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* PROYECTOS */
+.project {
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* EVENTOS */
+.event {
+    margin: 1%;
+    width: 48%;
+    background: black;
+}
+
+/* CONTACTO */
+.contact {
+    display: flex;
+    background-color: black;
+    color: white;
+    flex-wrap: wrap;
+}
+
+/* BOTÓN MENÚ */
+.burger-button {
+    display: none;
+}
+
+/* ================= MOBILE FIX ================= */
+@media screen and (max-width: 767px) {
+
+    .burger-button {
+        display: block;
+    }
+
+    .header {
+        height: auto;
+    }
+
+    .menu {
+        position: fixed;
+        left: -100vw;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(5,111,255,.9);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .menu.is-active {
+        left: 0;
+    }
+
+    .header ol {
+        display: block;
+        text-align: center;
+    }
+
+    .header a {
+        font-size: 2em;
+    }
+
+    .Jorge {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Jorge .titulo {
+        width: 100%;
+        font-size: 2em;
+    }
+
+    .project {
+        flex-direction: column;
+    }
+
+    .event {
+        width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+    }
+}
